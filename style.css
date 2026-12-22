@@ -265,3 +265,34 @@ body{background-image:url(img/pattern-blue.svg?v=3);background-size:260px 260px}
 
 /* Карточки шагов - белые */
 .step{background:#fff;-webkit-backdrop-filter:none;backdrop-filter:none;border-color:#fff}
+
+
+/* ---------- Купить: ссылка на Ozon ---------- */
+.section--buy{padding-top:0;scroll-margin-top:100px}
+.buy{
+  display:flex;align-items:center;justify-content:space-between;gap:40px;padding:48px;border-radius:28px;
+  background:linear-gradient(135deg,rgba(255,255,255,.72),rgba(255,255,255,.42));
+  -webkit-backdrop-filter:blur(12px) saturate(1.5);backdrop-filter:blur(12px) saturate(1.5);
+  border:1px solid rgba(255,255,255,.85);
+  box-shadow:0 14px 34px -18px rgba(9,27,51,.32),inset 0 1px 0 rgba(255,255,255,.9);
+}
+.buy h2{margin-bottom:.3em}
+.buy .lead{margin:0}
+.ozon{
+  display:flex;flex-direction:column;align-items:center;gap:14px;flex:none;padding:26px 40px;border-radius:20px;
+  background:#fff;border:1px solid rgba(0,91,255,.18);text-decoration:none;
+  box-shadow:0 12px 28px -18px rgba(0,91,255,.55);transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.ozon img{width:190px;height:auto;display:block}
+.ozon span{font-weight:700;font-size:16px;color:var(--ink)}
+.ozon:hover{transform:translateY(-2px);border-color:#005bff;box-shadow:0 18px 34px -18px rgba(0,91,255,.7)}
+.ozon:focus-visible{outline:3px solid #005bff;outline-offset:3px}
+@media (max-width:900px){
+  .buy{flex-direction:column;align-items:stretch;gap:24px;padding:32px}
+}
+@media (max-width:520px){
+  .section--buy{padding-top:0}
+  .buy{padding:24px 20px;border-radius:22px;gap:20px}
+  .ozon{padding:22px 20px}
+  .ozon img{width:160px}
+}
